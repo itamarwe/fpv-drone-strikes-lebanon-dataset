@@ -1956,20 +1956,6 @@
       }
     },
     {
-      "id": "2026-05-08_strike_on_humvee_in_naqoura",
-      "date": "2026-05-08",
-      "description": "Humvee, al-Bayyada (dive drone)",
-      "original_title": "استهداف آليّة هامفي لجيش العدوّ الإسرائيلي في بلدة البيّاضة جنوب لبنان بِمُحلّقة انقضاضيّة",
-      "town": "Al Bayada / Bayyadah",
-      "provenance": {
-        "source": "legacy_import"
-      },
-      "media": {
-        "video_key": "videos/2026-05-08_strike_on_humvee_in_naqoura.mp4",
-        "thumbnail_key": "thumbnails/2026-05-08_strike_on_humvee_in_naqoura.jpg"
-      }
-    },
-    {
       "id": "2026-05-08_resistance_strikes_enemy_forces_kfar_kila",
       "date": "2026-05-08",
       "description": "Series of resistance strikes on Israeli army forces, Rashaf (swarm of Ababil dive drones)",
