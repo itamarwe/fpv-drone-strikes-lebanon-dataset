@@ -43,6 +43,12 @@
       "to": "2026-05-12_humvee_naqoura_naqoura_iskandarounah_road_mmirleb_16261",
       "created_at": "2026-10-31",
       "reason": "Low-resolution duplicate; superseded by the 1080p official upload of the same footage"
+    },
+    {
+      "from": "2026-05-08_strike_on_humvee_in_naqoura",
+      "to": "2026-05-08_humvee_bayyadah_mmirleb_16048",
+      "created_at": "2026-12-08",
+      "reason": "Low-resolution duplicate of the same May 8 al-Bayyada Humvee footage; keep the 1080p official upload and its reviewed annotations"
     }
   ]
 }
